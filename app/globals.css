@@ -72,6 +72,48 @@ h1 {
 
 .note { color: var(--muted); margin-top: 0.5rem; }
 
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: clamp(0.75rem, 4vw, 1.75rem);
+  margin-top: 2rem;
+}
+
+.unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 3.5rem;
+}
+
+.value {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 600;
+  font-size: clamp(2rem, 9vw, 3.25rem);
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.label {
+  margin-top: 0.5rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.launch-date {
+  margin-top: 1.5rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.launched {
+  margin-top: 2rem;
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 1.5rem;
+}
+
 footer {
   position: absolute;
   bottom: 1.5rem;

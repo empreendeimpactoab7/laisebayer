@@ -1,3 +1,5 @@
+import Countdown from "./Countdown";
+
 export default function Home() {
   return (
     <main className="container">
@@ -8,6 +10,8 @@ export default function Home() {
         <div className="divider" />
         <p className="message">Site em construção</p>
         <p className="note">Em breve, um novo espaço para você nos conhecer.</p>
+        <Countdown />
+        <p className="launch-date">Lançamento em 5 de dezembro, às 18h</p>
       </div>
       <footer>© {new Date().getFullYear()} Laise Bayer Advogada</footer>
     </main>
