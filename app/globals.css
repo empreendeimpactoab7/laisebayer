@@ -1,0 +1,80 @@
+:root {
+  --bg: #f7f4ef;
+  --text: #1f2a37;
+  --muted: #6b7280;
+  --accent: #a8875a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12161c;
+    --text: #f1ede6;
+    --muted: #9ca3af;
+    --accent: #c9a978;
+  }
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.card { max-width: 560px; width: 100%; }
+
+.eyebrow {
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 600;
+  font-size: clamp(2.75rem, 9vw, 4.5rem);
+  line-height: 1;
+}
+
+.subtitle {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: clamp(1.25rem, 4vw, 1.75rem);
+  color: var(--muted);
+  margin-top: 0.5rem;
+}
+
+.divider {
+  width: 64px;
+  height: 1px;
+  background: var(--accent);
+  margin: 2rem auto;
+}
+
+.message {
+  font-size: 1.125rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+
+.note { color: var(--muted); margin-top: 0.5rem; }
+
+footer {
+  position: absolute;
+  bottom: 1.5rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
